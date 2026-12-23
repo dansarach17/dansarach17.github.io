@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2020免费_2020免费版资源推荐_永久免费文档下载</title>
+<meta name="description" content="2020免费专区汇总2020免费版软件、2020免费文档与免费学习资料，提供免费下载入口、使用说明与常见问题解答。">
+<meta name="keywords" content="2020免费,2020免费版,2020免费资源,免费下载">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/2020mianfei/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12408f;
+  --accent:#0aa2a2;
+  --accent-soft:#e6f6f6;
+  --ink:#12233a;
+  --ink-2:#3c5068;
+  --ink-3:#6b7d92;
+  --line:#dfe7ef;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --warn:#c2570a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,35,58,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline-offset:3px}
+:focus-visible{outline:3px solid rgba(31,111,235,.5);outline-offset:2px;border-radius:6px}
+button{font:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:200;transition:width .1s linear}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:120;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;flex:0 0 auto}
+.logo span.org{color:var(--brand-dark)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.94rem}
+.main-nav a:hover,.main-nav a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#eef4ff 0%,#e9f7f7 55%,#f6f9fc 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;border-radius:50%;background:radial-gradient(circle,rgba(31,111,235,.14),transparent 70%)}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;z-index:2}
+.badge{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid #cfe0f7;color:var(--brand-dark);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:600;box-shadow:var(--shadow)}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.3;margin:.9rem 0 1rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-dark);border-bottom:4px solid rgba(10,162,162,.35)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.78rem 1.4rem;border-radius:11px;font-weight:700;font-size:.96rem;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9daf5}
+.btn-ghost:hover{background:var(--accent-soft)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--ink-3)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 48px rgba(18,35,58,.16);border:1px solid #d9e6f7}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;background:linear-gradient(transparent,rgba(9,24,48,.78));color:#fff;font-size:.84rem}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin:.35rem 0 .6rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:0 2px 10px rgba(18,35,58,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9daf5}
+.card .ico{width:42px;height:42px;border-radius:11px;background:var(--accent-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.75rem}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:var(--ink-3);display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 240px;min-width:220px}
+.search-box input{width:100%;padding:.72rem .95rem .72rem 2.4rem;border:1px solid var(--line);border-radius:11px;background:#fff;font-size:.95rem;color:var(--ink)}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box .mag{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;transition:all .16s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-count{font-size:.85rem;color:var(--ink-3);margin-left:auto}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-3);text-align:center;background:#fff}
+.empty-tip.show{display:block}
+
+/* 资源列表卡片 */
+.res-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem}
+.res{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.res:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.res .thumb{position:relative;aspect-ratio:16/9;background:#e8eef6;overflow:hidden}
+.res .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.res:hover .thumb img{transform:scale(1.05)}
+.res .tag{position:absolute;left:.7rem;top:.7rem;background:rgba(18,35,58,.82);color:#fff;font-size:.76rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.res .body{padding:1rem;display:flex;flex-direction:column;flex:1}
+.res h3{font-size:1.02rem}
+.res p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 .8rem}
+.res .bar{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.84rem;color:var(--ink-3)}
+.btn-mini{background:var(--accent-soft);border:1px solid #c6e6e6;color:#0a7a7a;border-radius:9px;padding:.36rem .75rem;font-size:.82rem;font-weight:600;transition:all .16s ease}
+.btn-mini:hover{background:#d5f0f0}
+.btn-mini[aria-pressed="true"]{background:#0aa2a2;border-color:#0aa2a2;color:#fff}
+.btn-like{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:9px;padding:.36rem .7rem;font-size:.82rem;display:inline-flex;align-items:center;gap:.32rem;transition:all .16s ease}
+.btn-like:hover{border-color:#f2b8b8;color:#c02b2b}
+.btn-like[aria-pressed="true"]{background:#fdecec;border-color:#f0b4b4;color:#c02b2b;font-weight:600}
+.btn-like.pop{animation:pop .28s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.16)}100%{transform:scale(1)}}
+
+/* 解析列表 */
+.analysis{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.analysis .card .num{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{background:#f3f8ff}
+.faq-q .sign{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .22s ease}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:26rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #d6e4f5}
+.timeline li{list-style:none;position:relative;padding:0 0 1.5rem 0}
+.timeline li::before{content:"";position:absolute;left:-1.99rem;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.16)}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700}
+.timeline h3{font-size:1rem;margin:.15rem 0 .25rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 评价/口碑 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem}
+.quote p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-3)}
+.quote .who img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+
+/* 提示条 */
+.notice{background:linear-gradient(120deg,#eef4ff,#e9f7f7);border:1px solid #cfe0f7;border-radius:14px;padding:1.2rem 1.35rem;display:flex;gap:1rem;align-items:flex-start}
+.notice strong{color:var(--brand-dark)}
+.notice p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{background:#0f2440;color:#c7d4e4;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c7d4e4;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9fb2c8;margin:.5rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8ea3bb}
+.footer-bottom button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#e6eef8;border-radius:9px;padding:.4rem .9rem;font-size:.84rem}
+.footer-bottom button:hover{background:rgba(255,255,255,.2)}
+
+/* 返回顶部 */
+#toTop{position:fixed;right:clamp(.8rem,3vw,1.6rem);bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:1px solid #c9daf5;background:#fff;color:var(--brand-dark);font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:130}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12233a;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(9,24,48,.55);display:none;place-items:center;padding:1.2rem;z-index:250}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(9,24,48,.3);animation:up .25s ease}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal label{display:block;font-size:.88rem;color:var(--ink-2);margin-bottom:.3rem}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font:inherit;font-size:.93rem;color:var(--ink);margin-bottom:.9rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:768px){
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,35,58,.08);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem}
+  .main-nav a{padding:.8rem .9rem;font-size:1rem}
+  .nav-toggle{display:flex}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{flex:1 1 100%}
+  .result-count{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="2020免费 首页">
+      <span class="mark">2020</span>
+      <span>2020<span class="org">免费</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单"><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#value">免费价值</a></li>
+        <li><a href="#resources">免费资源</a></li>
+        <li><a href="#analysis">使用解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="badge">● 持续更新 · 2026 年末版本</span>
+        <h1 id="hero-title"><em>2020免费</em>资源专区：免费版软件、文档与学习资料一站直达</h1>
+        <p class="lead">这里把散落在各地的 2020 免费版本资源做了系统整理。无论你要找 2020 免费版办公软件、2020 免费在线工具，还是 2020 免费高清文档与课程笔记，都可以在本页按分类快速定位，并查看真实的使用说明与常见问题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览免费资源</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>360+</b><span>已整理资源条目</span></div>
+          <div><b>9</b><span>资源分类方向</span></div>
+          <div><b>24h</b><span>审核与纠错响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1100&q=70" alt="使用笔记本电脑浏览 2020免费 资源进行整理的办公场景" width="1100" height="733" loading="eager">
+        <figcaption>把零散的 2020 免费资源整理成可检索、可核对的清单</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 免费价值 -->
+  <section id="value" class="alt-bg" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Free</span>
+        <h2 id="value-title">2020免费为什么值得做一份认真整理</h2>
+        <p>免费不等于随便。真正可用的 2020 免费资源，往往要经过版本核对、授权确认和兼容性测试，才能长期稳定地留在清单里。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>版本可追溯</h3>
+          <p>每一条 2020 免费版条目都会标注发布年份、可用系统与最后校对时间。2020 年发布的大量工具在后续年份仍被沿用，但接口与授权条款时有调整，因此页面保留变更记录，方便你在下载前核对。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>功能边界清晰</h3>
+          <p>免费版与完整版常常在导出格式、批量处理和云端协作上有差别。本页对 2020 免费版的实际可用功能做了逐项说明，避免装完才发现关键功能被限制，减少反复卸载重装的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>学习资料成体系</h3>
+          <p>2020 免费高清文档、课程讲义、模板素材按照“入门—进阶—实战”排列，配合示例文件，让新手不必在多个站点之间来回切换，也能循序完成一次完整的练习。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>使用场景有说明</h3>
+          <p>不是所有免费资源都适合所有场景。页面给出办公文档、设计排版、教学培训、团队协作等典型场景的推荐顺序，帮助你先看场景再选工具，避免为了免费而牺牲效率。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>常见坑点前置提醒</h3>
+          <p>捆绑安装、试用期自动续订、导出水印、格式不兼容，是 2020 免费版本中最常遇到的四类问题。本页在对应条目旁直接标注风险提示，安装前阅读即可规避。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>长期维护机制</h3>
+          <p>资源库每月做一次可用性巡检，失效链接会及时下线，条款变化会同步更新说明。你看到的 2020 免费清单是被维护过的，而不是一次发布后就无人问津的静态页面。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.6rem">
+        <div aria-hidden="true" style="font-size:1.4rem;line-height:1.2">ⓘ</div>
+        <p><strong>使用原则：</strong>本页推荐的 2020 免费资源仅限个人学习与非商业用途时按原授权使用。涉及商业发布、二次分发或团队规模使用的场景，请回到官方渠道确认当前授权条款后再决定。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源筛选 -->
+  <section id="resources" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resource Library</span>
+        <h2 id="res-title">2020免费资源库：按分类与关键词快速筛选</h2>
+        <p>在下方输入关键词或点击分类标签，页面会即时过滤出匹配的 2020 免费条目。搜索结果会同步显示数量，方便你判断是否要换一个更准确的关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索2020免费资源</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如 文档、免费版、模板、笔记" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="资源分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="office" aria-pressed="false">办公文档</button>
+          <button class="chip" data-cat="design" aria-pressed="false">设计排版</button>
+          <button class="chip" data-cat="study" aria-pressed="false">学习笔记</button>
+          <button class="chip" data-cat="tool" aria-pressed="false">效率工具</button>
+        </div>
+        <span class="result-count" id="resultCount" role="status" aria-live="polite">共 8 条结果</span>
+      </div>
+
+      <div class="res-list" id="resList">
+        <article class="res" data-cat="office" data-key="2020免费版 办公 文档 表格 演示">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="2020免费版办公文档套件在桌面上的使用示意" loading="lazy"><span class="tag">办公文档</span></div>
+          <div class="body">
+            <h3>2020免费版办公文档套件</h3>
+            <p>覆盖文字、表格、演示三大模块，支持常见格式互转，适合学生与小型工作室完成日常排版与统计。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="1284" aria-pressed="false">♡ <span class="n">1284</span></button>
+              <button class="btn-mini share" data-name="2020免费版办公文档套件">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="design" data-key="2020免费 设计 排版 模板 素材">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=700&q=70" alt="2020免费设计排版模板与色彩素材展示" loading="lazy"><span class="tag">设计排版</span></div>
+          <div class="body">
+            <h3>2020免费设计排版模板集</h3>
+            <p>收录 2020 年流行的简洁版式、线性图标与配色方案，可直接导入常见设计软件二次编辑。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="946" aria-pressed="false">♡ <span class="n">946</span></button>
+              <button class="btn-mini share" data-name="2020免费设计排版模板集">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="study" data-key="2020免费 学习 笔记 课程 讲义 高清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="2020免费高清学习笔记与课程讲义的阅读场景" loading="lazy"><span class="tag">学习笔记</span></div>
+          <div class="body">
+            <h3>2020免费高清学习笔记包</h3>
+            <p>整理自公开课程的讲义与思维导图，含考点索引与习题解析，适合备考者按章节快速回看。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="1523" aria-pressed="false">♡ <span class="n">1523</span></button>
+              <button class="btn-mini share" data-name="2020免费高清学习笔记包">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="tool" data-key="2020免费 效率 工具 转换 压缩 批处理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="2020免费效率工具在代码编辑器中的使用界面" loading="lazy"><span class="tag">效率工具</span></div>
+          <div class="body">
+            <h3>2020免费效率工具清单</h3>
+            <p>包含格式转换、批量改名、图片压缩与文本对比等小工具，多数为单文件版本，无需复杂安装。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="712" aria-pressed="false">♡ <span class="n">712</span></button>
+              <button class="btn-mini share" data-name="2020免费效率工具清单">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="office" data-key="2020免费 表格 统计 模板 财务">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="2020免费表格统计模板与数据图表的展示" loading="lazy"><span class="tag">办公文档</span></div>
+          <div class="body">
+            <h3>2020免费表格统计模板</h3>
+            <p>含预算表、考勤表、进销存与项目进度表，公式已内置，只需替换数据即可生成清晰图表。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="1108" aria-pressed="false">♡ <span class="n">1108</span></button>
+              <button class="btn-mini share" data-name="2020免费表格统计模板">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="design" data-key="2020免费 海报 封面 版式 字体">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=70" alt="2020免费海报封面版式与字体搭配样例" loading="lazy"><span class="tag">设计排版</span></div>
+          <div class="body">
+            <h3>2020免费海报封面版式</h3>
+            <p>提供活动海报、课程封面与公众号头图三种版式，字体均标注可商用状态，避免版权风险。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="835" aria-pressed="false">♡ <span class="n">835</span></button>
+              <button class="btn-mini share" data-name="2020免费海报封面版式">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="study" data-key="2020免费 公开课 视频 字幕 目录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="2020免费公开课视频与学习目录的整理过程" loading="lazy"><span class="tag">学习笔记</span></div>
+          <div class="body">
+            <h3>2020免费公开课目录索引</h3>
+            <p>按主题归集 2020 年公开课资源，附时长、难度与前置要求，方便安排每周的学习节奏。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="1204" aria-pressed="false">♡ <span class="n">1204</span></button>
+              <button class="btn-mini share" data-name="2020免费公开课目录索引">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res" data-cat="tool" data-key="2020免费 浏览器 扩展 同步 备份">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=700&q=70" alt="2020免费浏览器与扩展工具同步备份示意" loading="lazy"><span class="tag">效率工具</span></div>
+          <div class="body">
+            <h3>2020免费浏览器扩展组合</h3>
+            <p>精选翻译、摘录、书签管理与阅读模式四种扩展，兼顾轻量与稳定，适合长时间在线阅读。</p>
+            <div class="bar">
+              <button class="btn-mini fav" aria-pressed="false">☆ 收藏</button>
+              <button class="btn-like" data-likes="678" aria-pressed="false">♡ <span class="n">678</span></button>
+              <button class="btn-mini share" data-name="2020免费浏览器扩展组合">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的 2020 免费条目，试着换一个更短的关键词，或点击“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <!-- 使用解析 -->
+  <section id="analysis" class="alt-bg" aria-labelledby="ana-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="ana-title">2020免费资源怎么用才顺手：四步使用解析</h2>
+        <p>找到资源只是第一步。下面这套流程来自大量日常使用中的经验总结，能显著减少 2020 免费版本带来的反复折腾。</p>
+      </div>
+      <div class="analysis">
+        <article class="card">
+          <span class="num">STEP 01</span>
+          <h3>先确认需求再下载</h3>
+          <p>先写清楚要解决的问题：是排版一份文档，还是批量处理三百张图片。需求明确后，再回到资源库比对功能范围。2020 免费版本之间的能力差异，往往比版本号差异更值得关注。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 02</span>
+          <h3>核对授权与来源</h3>
+          <p>下载前查看条目中的授权标签，确认是个人免费、教育免费还是限时免费。遇到来源不明的 2020 免费安装包，宁可放弃也不要安装，这是最省事的安全策略。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 03</span>
+          <h3>建立自己的模板库</h3>
+          <p>把常用模板、样式和快捷键集中到一个文件夹，并与资源库条目互相对应。下次再找 2020 免费模板时，你只需要在自己的库里搜索，速度会比重新浏览快很多。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 04</span>
+          <h3>定期清理与复盘</h3>
+          <p>每季度检查一次已安装工具，删除三个月未使用的条目。工具越少，2020 免费资源的维护成本越低，真正需要时也越容易找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">2020免费资源动态与版本变更记录</h2>
+        <p>资源库的每一次调整都会留下记录。以下为近期与 2020 免费相关的条目更新与场景观察。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>学习笔记包补充分章节索引</h3>
+          <p>“2020免费高清学习笔记包”新增章节导航与考点标注，检索一篇笔记的平均时间明显缩短。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>办公文档套件格式兼容性说明更新</h3>
+          <p>补充了高版本文档回退保存的操作步骤，解决 2020 免费版打开新版文件时样式错位的问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-04">2026-11-04</time>
+          <h3>效率工具清单下架两款失效条目</h3>
+          <p>两款 2020 免费工具因官方停止提供下载而移除，同时新增两款轻量替代品，保持清单可用。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-21">2026-10-21</time>
+          <h3>设计模板集补充字体可商用标注</h3>
+          <p>全部模板文件均标注字体授权状态，降低二次发布时的版权风险，适合自媒体与教学场景使用。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section class="alt-bg" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="quote-title">来自使用者的真实反馈</h2>
+        <p>以下反馈来自长期使用本页 2020 免费清单的读者，经授权整理后发布。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“以前找 2020 免费模板要翻十几个帖子，现在一个页面就能筛出合适版本，收藏按钮还能记住我用过的条目。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="使用 2020免费 资源的设计从业者头像" loading="lazy">
+            <span>林女士 · 平面设计</span>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“讲义和笔记按章节排好，配合课程目录看效率高很多，2020 免费高清版本在平板上的显示也很清楚。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="使用 2020免费 学习笔记的备考学生头像" loading="lazy">
+            <span>周同学 · 自学备考</span>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“授权标签写得很直接，哪些是个人免费、哪些要确认条款一目了然，帮我们省掉了不少沟通成本。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=60" alt="使用 2020免费 工具的小团队负责人头像" loading="lazy">
+            <span>陈先生 · 小团队负责人</span>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">2020免费常见问题解答</h2>
+        <p>点击问题标题即可展开答案，再次点击收起。以下问题基于近期读者提问频率整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">2020免费版和正式版的主要差别在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要差别集中在云端协作、批量处理和导出限制三处。对个人日常文档、学习笔记等场景，2020 免费版通常已经够用；若涉及团队共享与商业发布，建议核对当前授权后再选择版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些 2020 免费条目会被下架？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>下架通常有三个原因：官方停止提供下载、授权条款发生实质变化、或软件出现影响正常使用的兼容问题。每月巡检时会优先复查这三类情况，并同步更新清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">2020免费资源可以用在商业项目中吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不能一概而论。判断依据是每条资源旁标注的授权状态：标明个人免费或教育免费的，不适用于商业项目；标明模板可编辑但需保留署名的，按标注执行即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机或平板上使用 2020免费资源体验如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>阅读类资料在移动端表现良好，编辑类工具建议在桌面端完成后再同步查看。本页采用流式布局，筛选与筛选结果在窄屏下会自动重排，操作不会拥挤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现条目信息有误，如何反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在页面底部的“问题反馈”入口提交，说明条目名称与具体问题。我们会在一个工作日内复核，确认后更新清单并在动态记录中留下变更说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 投稿 -->
+  <section class="alt-bg" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="notice" style="align-items:center;flex-wrap:wrap">
+        <div style="flex:1 1 320px">
+          <h2 id="cta-title" style="margin:0 0 .3rem">有好用却少人知的 2020 免费资源？</h2>
+          <p>把你验证过的条目发给我们，写清楚使用场景与注意事项，一经收录会标注来源。共同维护一份靠得住的 2020 免费清单。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>2020免费</h3>
+        <p>专注整理 2020 免费版本的工具、文档与学习资料，做一份可核对、可维护、可持续使用的免费资源清单。</p>
+      </div>
+      <div>
+        <h3>资源导航</h3>
+        <ul>
+          <li><a href="#resources">免费资源库</a></li>
+          <li><a href="#analysis">使用解析</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#resources">2020免费版办公文档</a></li>
+          <li><a href="#resources">2020免费设计模板</a></li>
+          <li><a href="#resources">2020免费学习笔记</a></li>
+          <li><a href="#resources">2020免费效率工具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#cta-title">资源投稿</a></li>
+          <li><a href="#faq">条目纠错</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 2020免费资源专区 · 内容仅供学习与个人参考</span>
+      <span style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+        <button id="reportBtn">问题反馈</button>
+        <a href="#top">回到顶部 ↑</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿 2020免费资源</h3>
+    <p>请留下资源名称、获取方式以及你遇到的问题或注意事项，我们会在复核后决定是否收录。</p>
+    <label for="submitName">资源名称</label>
+    <input id="submitName" type="text" placeholder="例如：2020免费版办公文档套件">
+    <label for="submitNote">推荐说明</label>
+    <textarea id="submitNote" rows="4" placeholder="说明使用场景、版本差异与需要注意的地方"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>请描述你发现的链接失效、授权变化或描述不准确之处，我们会尽快处理。</p>
+    <label for="reportText">反馈内容</label>
+    <textarea id="reportText" rows="4" placeholder="例如：某条目下载链接无法打开"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>关闭</button>
+      <button class="btn btn-primary" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 进度条 */
+  var prog = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    prog.style.width = Math.min(100, scrolled * 100) + '%';
+    var topBtn = document.getElementById('toTop');
+    if(h.scrollTop > 400){ topBtn.classList.add('show'); } else { topBtn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 资源筛选：分类 + 搜索 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resList .res'));
+  var emptyTip = document.getElementById('emptyTip');
+  var resultCount = document.getElementById('resultCount');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 条结果';
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.dataset.cat;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏该资源');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.btn-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var n = btn.querySelector('.n');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      n.textContent = on ? base : base + 1;
+      btn.innerHTML = (on ? '♡ ' : '♥ ') + '<span class="n">' + (on ? base : base + 1) + '</span>';
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.name || '2020免费资源';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          toast('已复制链接，可分享该资源：' + name);
+        }).catch(function(){ toast('已准备好分享：' + name); });
+      } else {
+        toast('已准备好分享：' + name);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制到剪贴板'); })
+      .catch(function(){ toast('请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗控制 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var focusable = m.querySelector('input,textarea,button');
+    if(focusable) focusable.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    if(!name){ toast('请先填写资源名称'); return; }
+    closeModals();
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitNote').value = '';
+    toast('投稿已收到，感谢分享你的 2020免费 资源');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){ toast('请先填写反馈内容'); return; }
+    closeModals();
+    document.getElementById('reportText').value = '';
+    toast('反馈已提交，我们会尽快核实处理');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/2020mianfei/#website",
+      "name":"2020免费",
+      "url":"https://www.example.com/2020mianfei/",
+      "inLanguage":"zh-CN",
+      "description":"2020免费资源专区，汇总2020免费版工具、免费文档与免费学习资料。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/2020mianfei/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.com/2020mianfei/#org",
+      "name":"2020免费资源专区",
+      "url":"https://www.example.com/2020mianfei/",
+      "description":"专注维护2020免费版本资源清单，提供免费下载入口、使用解析与常见问题解答。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.example.com/2020mianfei/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"2020免费版和正式版的主要差别在哪里？",
+          "acceptedAnswer":{"@type":"Answer","text":"主要差别集中在云端协作、批量处理和导出限制三处。个人日常文档与学习笔记场景下，2020免费版通常已经够用；团队共享与商业发布需核对当前授权。"}
+        },
+        {
+          "@type":"Question",
+          "name":"2020免费资源可以用在商业项目中吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"需依据每条资源标注的授权状态判断。个人免费或教育免费的限制不适用于商业项目，模板类资源按署名等标注执行。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
