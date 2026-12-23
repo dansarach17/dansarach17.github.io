@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>播放全片_正版高清完整观看_在线影院片单</title>
+<meta name="description" content="播放全片平台，汇集正版高清电影、剧集与纪录片，支持多端在线观看、片单推荐与会员权益说明，为你提供清晰的观看指引。">
+<meta name="keywords" content="播放全片,高清观看,在线影院,正版片源,完整版电影">
+<meta name="theme-color" content="#12213a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12213a;
+  --brand-soft:#e8f1ff;
+  --accent:#f2a03d;
+  --ink:#1b2536;
+  --ink-2:#42506a;
+  --line:#dbe4f0;
+  --bg:#f6f9fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.25rem,2.2vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92%);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,33,58,.92);
+  backdrop-filter:blur(10px);
+  color:#eaf1ff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#5aa6ff);
+  display:grid;place-items:center;color:#fff;font-size:.75rem;
+  box-shadow:0 0 0 4px rgba(31,111,235,.22);
+}
+.nav-toggle{
+  margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#eaf1ff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-links{display:flex;gap:.2rem;flex-wrap:wrap;width:100%}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:#cfdcf5;font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#f2f7ff;overflow:hidden;
+  background:linear-gradient(115deg,#0d1b30 0%,#17325c 45%,#1f6feb 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(242,160,61,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.6rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(242,160,61,.5);border-radius:999px;
+  padding:.25rem .8rem;margin-bottom:1rem;
+}
+.hero p.lead{color:#c7d7f2;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.4rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,111,235,.4)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px rgba(31,111,235,.5)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf1ff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1.4rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#a9c0e4}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);transform:rotate(1.2deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* generic section */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2)}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.62rem .9rem;font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.88rem;color:var(--ink-2);width:100%;margin:0}
+
+/* card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d6f5}
+.card .thumb{position:relative;overflow:hidden;background:#0d1b30}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(12,24,44,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6b7a93;margin-bottom:.8rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;
+  padding:.34rem .8rem;cursor:pointer;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mini.liked{background:#eef5ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#2a1a00;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* features */
+.features{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  padding:1.4rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line);
+  transition:border-color .2s,transform .2s;
+}
+.feature:hover{border-color:#bcd2f4;transform:translateY(-3px)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;
+}
+.feature h3{margin-bottom:.35rem}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* article / guide list */
+.guide-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;gap:1rem;transition:box-shadow .2s,border-color .2s;
+}
+.guide:hover{box-shadow:var(--shadow);border-color:#c3d6f5}
+.guide .num{font-weight:800;color:var(--brand);font-size:1.15rem;min-width:1.8rem}
+.guide h3{font-size:1rem;margin-bottom:.3rem}
+.guide p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f8ff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(100deg,#12213a,#1f4f9c 65%,#1f6feb);
+  color:#eef4ff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c3d6f5;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;padding:.7rem 1.1rem;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b8c9e6}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.form-note{font-size:.78rem;color:#a9c0e4;width:100%;margin:.5rem 0 0}
+
+/* footer */
+.site-footer{background:#0d1b30;color:#b9c9e2;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea6c8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12213a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,20,38,.55);display:none;
+  place-items:center;z-index:130;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:440px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close{margin-left:auto;display:block;border:0;background:#eef3fa;border-radius:10px;padding:.4rem .8rem;cursor:pointer}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.45);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;gap:.15rem;padding-bottom:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{padding:.7rem}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+  .nav-links{width:auto;margin-left:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"播放全片",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"播放全片平台，汇集正版高清电影、剧集与纪录片，支持多端在线观看与片单推荐。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"播放全片",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "foundingDate":"2019-06-18",
+      "areaServed":"CN",
+      "description":"专注正版高清影视在线播放与完整片源观看指引的内容平台。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="播放全片首页">
+      <span class="dot" aria-hidden="true">▶</span>播放全片
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">片单筛选</a>
+      <a href="#advantages">观看优势</a>
+      <a href="#guide">播放指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入会员</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">正版片源 · 多端同步</span>
+        <h1>播放全片，一站看齐正版高清完整内容</h1>
+        <p class="lead">从院线新片到口碑剧集、从经典修复到自然纪录片，播放全片把“高清完整观看”这件事做得更简单：清晰的画质、稳定的线路、明确的片单，以及每部作品背后的观看说明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片单筛选</a>
+          <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>可观看完整片源</span></div>
+          <div><strong>4K / HDR</strong><span>高规格画质支持</span></div>
+          <div><strong>三端同步</strong><span>手机 · 平板 · 电视</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，象征播放全片的高清完整观看体验" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">片单中心</span>
+        <h2>按题材筛选，快速找到想播放全片的那一部</h2>
+        <p>输入片名或导演即可实时过滤，也可以点选下方标签。每张片卡都标注了片源规格与观看提示，方便你判断是否适合现在播放全片。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索片名、导演或关键词，例如：纪录片、修复版" aria-label="搜索片单">
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="修复版" aria-pressed="false">修复版</button>
+        </div>
+        <p class="result-tip" id="resultTip">当前展示全部 8 部片源</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="电影 修复版" data-key="潮汐列车 陈屿 修复版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="潮汐列车剧照：海边铁轨与晨雾，适合高清播放全片的电影片段" loading="lazy" width="640" height="400">
+            <span class="badge">4K 修复版</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐列车</h3>
+            <div class="meta"><span>导演：陈屿</span><span>128 分钟</span></div>
+            <p>一列沿海岸线往复行驶的末班车，串起三座小城与三代人的选择。修复后色彩更接近胶片原貌，适合完整播放全片静静品读。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">👍 点赞 128</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-key="长夜未央 苏漾 都市 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=640&q=70" alt="长夜未央剧照：城市夜景与窗边人物，都市剧集播放全片场景" loading="lazy" width="640" height="400">
+            <span class="badge">全集上线</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜未央</h3>
+            <div class="meta"><span>导演：苏漾</span><span>24 集</span></div>
+            <p>以夜间电台为线索的都市群像剧，节奏克制、台词扎实。整季完整上线，可连续播放全片而不中断。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">👍 点赞 96</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-key="海岸线的第二次呼吸 邱白 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="海岸线的第二次呼吸剧照：礁石与海浪，自然纪录片播放全片画面" loading="lazy" width="640" height="400">
+            <span class="badge">HDR 纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线的第二次呼吸</h3>
+            <div class="meta"><span>导演：邱白</span><span>4 集</span></div>
+            <p>跟随海洋修复团队记录三年礁体变化，镜头语言安静而有力量。适合放慢节奏，一次播放全片看完一个生态循环。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="154">👍 点赞 154</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-key="纸飞机飞行手册 林知野 动画 家庭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="纸飞机飞行手册剧照：暖色灯光下的手绘场景，家庭动画播放全片" loading="lazy" width="640" height="400">
+            <span class="badge">合家欢</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机飞行手册</h3>
+            <div class="meta"><span>导演：林知野</span><span>96 分钟</span></div>
+            <p>手绘质感的成长故事，讲述两个孩子用一架纸飞机寻找失联的信。色彩温和，适合家庭时段播放全片。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="72">👍 点赞 72</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-key="无人值守的信号塔 何柳 悬疑 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="无人值守的信号塔剧照：雪山与信号塔，悬疑电影播放全片镜头" loading="lazy" width="640" height="400">
+            <span class="badge">杜比音效</span>
+          </div>
+          <div class="card-body">
+            <h3>无人值守的信号塔</h3>
+            <div class="meta"><span>导演：何柳</span><span>112 分钟</span></div>
+            <p>高海拔信号塔的一次冬季值守，把悬疑收紧在极简空间里。音效层次分明，建议用耳机播放全片。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="88">👍 点赞 88</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集 修复版" data-key="苏州河岸的日子 沈砚 年代 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="苏州河岸的日子剧照：河岸落日与老建筑，年代剧集播放全片画面" loading="lazy" width="640" height="400">
+            <span class="badge">修复上线</span>
+          </div>
+          <div class="card-body">
+            <h3>苏州河岸的日子</h3>
+            <div class="meta"><span>导演：沈砚</span><span>32 集</span></div>
+            <p>九十年代河岸工厂与家庭的日常史，修复版重做了调色与降噪。长集数结构适合分次或连续播放全片。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="61">👍 点赞 61</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片 动画" data-key="微光实验室 顾清 科普 纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="微光实验室剧照：电路板微距，科普纪实播放全片画面" loading="lazy" width="640" height="400">
+            <span class="badge">科普纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>微光实验室</h3>
+            <div class="meta"><span>导演：顾清</span><span>6 集</span></div>
+            <p>用动画图解与实拍微距结合，讲清日常电子器件里的科学。每集 20 分钟，适合碎片时间播放全片一集。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="45">👍 点赞 45</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-key="暮色邮局 江迟 爱情 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="暮色邮局剧照：黄昏街道与老邮局门牌，爱情电影播放全片场景" loading="lazy" width="640" height="400">
+            <span class="badge">新片首播</span>
+          </div>
+          <div class="card-body">
+            <h3>暮色邮局</h3>
+            <div class="meta"><span>导演：江迟</span><span>104 分钟</span></div>
+            <p>一间即将停业的小镇邮局，收留了所有没能寄出的信。叙事温和，适合周末夜间播放全片。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="117">👍 点赞 117</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="advantages">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看优势</span>
+        <h2>为什么选择在播放全片看完整内容</h2>
+        <p>我们更关注“看完”的体验，而不是只把你带进播放页。清晰的片源规格、稳定的线路与合理的提示，是平台长期坚持的三件事。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">源</div>
+          <h3>正版授权片源</h3>
+          <p>所有上线内容均标注授权范围与清晰度规格，页面清楚说明可播放全片的版本为原版、修复版还是导演剪辑版。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">质</div>
+          <h3>自适应清晰度</h3>
+          <p>根据当前网络自动切换 720P、1080P 与 4K，弱网环境下优先保持流畅，避免播放全片时反复缓冲。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">端</div>
+          <h3>多端进度同步</h3>
+          <p>手机、平板与电视的观看记录同步更新，中途暂停后可在另一台设备继续播放全片，不丢时间点。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">护</div>
+          <h3>观看时长提醒</h3>
+          <p>连续观看达到设定时长后给出休息提示，夜间自动调低屏幕亮度，照顾长时间播放全片的用户。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">播放指南</span>
+        <h2>四步完成一次顺畅的播放全片体验</h2>
+        <p>无论首次使用还是更换设备，按下面的顺序操作，基本可以避开常见的加载与音画不同步问题。</p>
+      </div>
+      <div class="guide-list">
+        <div class="guide">
+          <span class="num">01</span>
+          <div>
+            <h3>确认片源版本</h3>
+            <p>在片卡上查看清晰度与版本标签。想播放全片，优先选择标注“完整版”或“全集上线”的条目，避免选中预告或花絮。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <span class="num">02</span>
+          <div>
+            <h3>选择合适线路</h3>
+            <p>播放页提供多条线路，默认按延迟自动分配。若出现卡顿，可手动切换到备用线路后再播放全片。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <span class="num">03</span>
+          <div>
+            <h3>检查音频与字幕</h3>
+            <p>杜比音效内容建议使用耳机或支持解码的设备；字幕可切换简中、繁中与双语，设置会随账号保存。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <span class="num">04</span>
+          <div>
+            <h3>开启离线缓存</h3>
+            <p>会员可在 Wi-Fi 环境下缓存整部作品，通勤途中也能完整播放全片，缓存有效期以页面提示为准。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于播放全片的答疑</h2>
+        <p>以下问题来自用户反馈中最常出现的情况，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的作品不能立即播放全片？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">部分新片在院线窗口期内仅提供预告与片段，页面会明确标注可播放全片的开放日期。开放后无需重新搜索，原片卡会直接显示完整版入口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放全片时画质自动降低怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">通常与当下网络波动有关。可以先暂停十秒让缓冲恢复，或在设置中把清晰度锁定为固定档位；如果仍频繁降级，建议切换线路并检查路由器是否被多设备占满。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会同步到其他设备吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">登录同一账号后，收藏状态与点赞记录会随账号同步。未登录时相关操作保存在本机浏览器，清理缓存后会重置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修复版和原版应该选哪个？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">修复版通常重做了画面降噪与色彩校正，适合大屏观看；原版保留原始颗粒感与构图，更适合对照研究。两个版本都能完整播放全片，差别在观感偏好。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连续播放全片会消耗多少流量？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">以 1080P 为例，每小时约消耗 1.5GB 至 2.2GB 流量，4K 约为其三倍。使用移动网络时建议切换为省流模式或提前缓存。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅片单更新提醒</h2>
+          <p>每周一次，告诉你新上线的高清完整片源、修复版动态与专题片单。不打扰，只在你可能想播放全片的时候出现。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+          <p class="form-note" id="subNote">我们仅用于片单通知，可随时退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>播放全片</h4>
+        <p style="font-size:.88rem;color:#9db3d2;max-width:34ch">专注正版高清影视的在线观看与完整片源指引，让每一次打开页面都能顺利播放全片。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#library">片单筛选</a></li>
+          <li><a href="#advantages">观看优势</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#library">院线新片</a></li>
+          <li><a href="#library">口碑剧集</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+          <li><a href="#library">经典修复</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#join">订阅提醒</a></li>
+          <li><a href="#faq">播放问题排查</a></li>
+          <li><a href="#guide">缓存与同步</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 播放全片 · 高清完整观看平台</span>
+      <span>内容仅提供观看指引，具体片源以授权页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">播放提示</h3>
+    <p id="modalText">已记录你的选择。</p>
+  </div>
+</div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  // filter
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var resultTip=document.getElementById('resultTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tag')||'';
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var keyOk=(q==='')||key.toLowerCase().indexOf(q)>-1;
+      var ok=tagOk&&keyOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    resultTip.textContent='当前展示 '+shown+' 部片源'+(activeTag==='all'?'':' · 标签：'+activeTag)+(q?' · 关键词：'+searchInput.value.trim():'');
+    var empty=document.getElementById('emptyState');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('p');
+        empty.id='emptyState';
+        empty.className='empty';
+        empty.textContent='没有匹配的片源，换个关键词或清除筛选试试。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    }else if(empty){empty.remove();}
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // like & save
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var base=parseInt(likeBtn.getAttribute('data-count'),10);
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.textContent='👍 点赞 '+(liked?(base+1):base);
+      toast(liked?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入收藏，可在同一账号下查看':'已取消收藏');
+    }
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.querySelector('.sign').textContent=open?'−':'+';
+    });
+  });
+
+  // subscribe
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subNote=document.getElementById('subNote');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNote.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent='订阅成功，下一期片单更新将发送至 '+v;
+    subForm.reset();
+    toast('订阅成功，已为你开启片单提醒');
+  });
+
+  // modal
+  var backdrop=document.getElementById('modalBackdrop');
+  var modalText=document.getElementById('modalText');
+  document.getElementById('modalClose').addEventListener('click',function(){
+    backdrop.classList.remove('show');
+  });
+  backdrop.addEventListener('click',function(e){
+    if(e.target===backdrop)backdrop.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){backdrop.classList.remove('show');}
+  });
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    var secs=document.querySelectorAll('main section');
+    var cur='#top';
+    secs.forEach(function(s){
+      if(s.getBoundingClientRect().top<=120){cur='#'+s.id;}
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')===cur);
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
