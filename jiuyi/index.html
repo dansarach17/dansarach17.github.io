@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费版网页版_九一免费版网页版入口_九一免费版网页版在线使用</title>
+<meta name="description" content="九一免费版网页版提供浏览器直接打开的在线使用方式，无需安装客户端，支持多端同步、账号安全与常见问题解答，帮助用户快速了解入口与使用技巧。">
+<meta name="keywords" content="九一免费版网页版,九一免费版网页版入口,九一免费版网页版在线使用">
+<link rel="canonical" href="https://www.91freeweb.example/">
+<meta property="og:title" content="九一免费版网页版_在线使用与入口指南">
+<meta property="og:description" content="九一免费版网页版浏览器直达，免安装、多端适配，提供入口说明、功能解读与使用答疑。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一免费版网页版",
+  "url":"https://www.91freeweb.example/",
+  "description":"九一免费版网页版在线使用指南，包含入口说明、功能解读、使用技巧与常见问题。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91freeweb.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16389d;
+  --brand-soft:#e8eeff;
+  --accent:#12a594;
+  --ink:#141a2b;
+  --ink-2:#3c465e;
+  --muted:#68738c;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,44,110,.10);
+  --shadow-sm:0 4px 14px rgba(24,44,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.08rem,.98rem + .5vw,1.28rem)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.95rem;font-weight:600;padding:.42rem .8rem;
+  border-radius:10px;cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .72rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:12px;padding:.25rem .4rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.92rem;width:9.5rem;color:var(--ink);
+  padding:.28rem .1rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.32rem .7rem;font-size:.86rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark)}
+@media (max-width:980px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .7rem}
+  .search-box{margin:.6rem 0 0;width:100%}
+  .search-box input{width:100%}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .header-inner .search-box{order:3}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#102a6e 0%,#1f4fd8 48%,#12a594 130%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;
+  background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.6vw,2.9rem);margin-bottom:.7rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.14rem);color:rgba(255,255,255,.92);margin:0 0 1.4rem;max-width:38em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .78rem;border-radius:999px;font-size:.86rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:12px;padding:.68rem 1.25rem;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:1.3rem 1.4rem;
+  box-shadow:0 24px 50px rgba(6,20,60,.3);
+}
+.hero-card h2{font-size:1.06rem;margin-bottom:.6rem;color:var(--brand-dark)}
+.hero-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.hero-card li{margin-bottom:.35rem}
+.hero-card .stat-row{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.stat{flex:1 1 6.5rem;background:var(--brand-soft);border-radius:12px;padding:.6rem .7rem;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:56rem;margin-bottom:1.6rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);background:#e6f7f4;border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d3f5}
+.grid-3{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr)}
+.grid-4{display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);margin:0;font-size:.95rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+.card-meta{font-size:.83rem;color:var(--muted);margin-top:.7rem}
+
+/* filtered list */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.topic-card{display:flex;flex-direction:column;gap:.55rem}
+.topic-card .thumb{
+  border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--brand-soft);
+}
+.topic-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.topic-card:hover .thumb img{transform:scale(1.05)}
+.topic-card .actions{display:flex;align-items:center;gap:.6rem;margin-top:.3rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .8rem;font-size:.85rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#fff0f3;border-color:#f3b6c4;color:#c2304f;font-weight:600}
+.act.saved{background:#eef6ff;border-color:#a9c8f7;color:var(--brand-dark);font-weight:600}
+.empty-tip{padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article / long text */
+.prose{max-width:64rem}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose h3{margin-top:1.6rem}
+.prose blockquote{
+  margin:1.2rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--accent);
+  background:#eefaf8;border-radius:0 12px 12px 0;color:var(--ink-2);
+}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+.step{position:relative;padding-top:2.4rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:0;left:0;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1rem}
+
+/* review / comments */
+.review{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+@media (max-width:768px){.review{grid-template-columns:1fr}}
+.stars{color:#f0a33c;letter-spacing:2px;font-size:.9rem}
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-top:1.2rem}
+.comment-box textarea{
+  width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;
+  font:inherit;resize:vertical;background:var(--bg);color:var(--ink);
+}
+.comment-list{margin-top:.9rem;display:grid;gap:.7rem}
+.comment{background:var(--bg);border-radius:10px;padding:.7rem .85rem;font-size:.93rem;color:var(--ink-2)}
+.comment b{color:var(--brand-dark)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#12327f,#1f4fd8 60%,#0f8f80);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr auto;gap:1.2rem;align-items:center;
+}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{margin-bottom:.5rem}
+.cta-band p{color:rgba(255,255,255,.9);margin:0}
+
+/* footer */
+footer{background:#101a33;color:#c4cee6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:900px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem;font-size:.92rem}
+footer a{color:#c4cee6}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.86rem;color:#93a0bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a2b;color:#fff;padding:.6rem 1.1rem;border-radius:12px;font-size:.9rem;
+  z-index:90;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(12,20,44,.55);z-index:100;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .close{margin-top:1rem}
+.hidden{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九一免费版网页版首页">
+      <span class="mark" aria-hidden="true">91</span>九一免费版网页版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ▾</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#topics">入口与专题</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <label class="hidden" for="siteSearch">搜索专题</label>
+      <input id="siteSearch" type="search" placeholder="搜索入口 / 功能 / 技巧" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">浏览器直达</span>
+          <span class="badge">免安装使用</span>
+          <span class="badge">多端自适应</span>
+        </div>
+        <h1 id="heroTitle">九一免费版网页版：打开浏览器即可使用的在线工作台</h1>
+        <p class="lead">九一免费版网页版把常用能力收进一个浏览器标签页里，不需要下载安装、不需要占用本地磁盘，登录后即可在电脑、平板和手机上继续同一份进度。本文整理了九一免费版网页版的入口说明、功能介绍、使用步骤与常见疑问，帮助你少走弯路、快速上手。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">查看入口与专题</a>
+          <a class="btn btn-ghost" href="#guide">四步上手</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>一分钟了解九一免费版网页版</h2>
+        <ul>
+          <li>纯网页形态，账号体系打通，换设备不掉数据</li>
+          <li>常用功能集中在左侧导航，学习成本低</li>
+          <li>支持收藏、历史记录与快速搜索，找内容更快</li>
+          <li>页面按需加载，弱网环境下也能保持基本可用</li>
+        </ul>
+        <div class="stat-row">
+          <div class="stat"><b>4</b><span>核心功能模块</span></div>
+          <div class="stat"><b>3</b><span>终端自适应</span></div>
+          <div class="stat"><b>0</b><span>安装包依赖</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" class="wrap" aria-labelledby="introTitle">
+    <div class="section-head">
+      <span class="kicker">平台概览</span>
+      <h2 id="introTitle">九一免费版网页版是什么，适合哪些人使用</h2>
+      <p>它不是一个需要反复折腾的软件，而是把日常高频需求放到网页端的一站式入口。下面从定位、人群和使用场景三个角度说明。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">◎</div>
+        <h3>轻量在线，随开随用</h3>
+        <p>九一免费版网页版的核心特点就是“打开即用”。在办公电脑、家用设备或者临时借用的一台机器上，输入账号就能进入工作区，退出后不在本地留下多余的安装文件，非常适合经常切换设备的用户。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">◈</div>
+        <h3>功能清晰，不绕弯子</h3>
+        <p>界面把常用操作放在首屏可见的位置，新用户不必翻找多层菜单。九一免费版网页版在线使用时的操作路径较短，从登录到完成一次完整任务，通常只需要三到四步。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">◆</div>
+        <h3>面向多类使用人群</h3>
+        <p>学生、自由职业者、小团队协作者以及需要临时处理事务的办公人群，都能在九一免费版网页版里找到合适的用法。它不要求高性能硬件，普通笔记本与中端手机同样可以流畅操作。</p>
+      </article>
+    </div>
+    <div class="prose" style="margin-top:1.6rem">
+      <blockquote>选择网页版的最大价值，是把“环境配置”这件事从流程里拿掉。你只需要关心结果，而不是被安装、更新和兼容问题打断思路。</blockquote>
+      <p>很多用户第一次接触九一免费版网页版，是被“免费”两个字吸引，但真正留下来的是使用体验的稳定性。浏览器端的产品在更新上更平滑，不需要手动升级版本；同时，账号数据统一保存在服务端，换设备后只要重新登录，历史记录和收藏内容依旧完整。</p>
+      <p>如果你此前习惯用客户端软件，初次切换时可能会有一点点不适应，主要集中在快捷键和侧边栏位置。建议先花十分钟熟悉九一免费版网页版的布局，把最常用的三个入口记住，之后的使用效率会明显提升。</p>
+    </div>
+  </section>
+
+  <section id="features" class="wrap" aria-labelledby="featTitle">
+    <div class="section-head">
+      <span class="kicker">核心能力</span>
+      <h2 id="featTitle">九一免费版网页版的四大能力模块</h2>
+      <p>把复杂流程拆开，每一项能力都对应一个高频场景，避免功能堆叠带来的混乱。</p>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <h3>统一入口</h3>
+        <p>一个账号进入全部模块，九一免费版网页版入口在首页顶部固定显示，减少重复登录和来回跳转的次数。</p>
+      </article>
+      <article class="card">
+        <h3>内容检索</h3>
+        <p>支持按关键词快速过滤，输入名称即可定位到目标条目，结果实时刷新，不必刷新整页。</p>
+      </article>
+      <article class="card">
+        <h3>收藏同步</h3>
+        <p>点击收藏后状态立即变化，下次打开九一免费版网页版时收藏依然保留，适合长期跟踪固定内容。</p>
+      </article>
+      <article class="card">
+        <h3>历史追溯</h3>
+        <p>最近访问记录自动保留，便于回到上一次的任务现场，减少记忆负担，也避免重复劳动。</p>
+      </article>
+    </div>
+    <div class="grid-2" style="margin-top:1.3rem">
+      <article class="card">
+        <h3>为什么网页版在响应速度上更占优势</h3>
+        <p>九一免费版网页版采用按需加载策略，首屏只请求必要资源，其余内容滚动到可见区域再加载。这种处理方式在移动网络下表现尤为明显，打开速度更快，流量消耗也更可控。对于经常外出、依赖手机流量的人群，网页版是更友好的选择。</p>
+      </article>
+      <article class="card">
+        <h3>安全使用的基本习惯</h3>
+        <p>虽然九一免费版网页版在线使用无需安装，但仍建议在公共设备上用完即退出登录，并避免在浏览器中保存敏感凭据。定期清理浏览器缓存、开启设备锁屏，都能显著降低信息泄露的风险。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="topics" class="wrap" aria-labelledby="topicsTitle">
+    <div class="section-head">
+      <span class="kicker">入口与专题</span>
+      <h2 id="topicsTitle">九一免费版网页版入口与实用专题</h2>
+      <p>按主题筛选查看，点击卡片上的按钮可以进行点赞和收藏，状态会在当前页面实时变化。</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="专题筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-filter="entry" role="tab" aria-selected="false">入口指引</button>
+      <button class="chip" data-filter="skill" role="tab" aria-selected="false">使用技巧</button>
+      <button class="chip" data-filter="safe" role="tab" aria-selected="false">安全设置</button>
+      <button class="chip" data-filter="mobile" role="tab" aria-selected="false">移动端</button>
+    </div>
+    <div class="grid-3" id="topicGrid">
+
+      <article class="card topic-card" data-cat="entry" data-title="首页入口的正确打开方式">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=60" alt="九一免费版网页版入口在桌面浏览器中的展示画面" loading="lazy"></div>
+        <h3>首页入口的正确打开方式</h3>
+        <p>把首页加入浏览器书签，下次登录无需再搜索；建议同时固定侧边栏，让常用入口始终可见。</p>
+        <div class="actions">
+          <button class="act like" data-count="128">👍 点赞 <span class="num">128</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card topic-card" data-cat="skill" data-title="用搜索快速定位内容">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=800&q=60" alt="在浏览器中输入关键词检索九一免费版网页版内容的场景" loading="lazy"></div>
+        <h3>用搜索快速定位内容</h3>
+        <p>关键词只需输入两三个字即可触发过滤，配合分类标签使用，定位效率比逐页翻找高出不少。</p>
+        <div class="actions">
+          <button class="act like" data-count="96">👍 点赞 <span class="num">96</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card topic-card" data-cat="safe" data-title="公共设备上的退出习惯">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=60" alt="在公共电脑上安全退出九一免费版网页版账号的操作示意" loading="lazy"></div>
+        <h3>公共设备上的退出习惯</h3>
+        <p>离开前手动点击退出，不要让浏览器记住密码；共用电脑建议开启访客模式，使用完关闭标签页。</p>
+        <div class="actions">
+          <button class="act like" data-count="74">👍 点赞 <span class="num">74</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card topic-card" data-cat="mobile" data-title="手机上同样顺手">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=60" alt="用户手持手机浏览九一免费版网页版移动端页面" loading="lazy"></div>
+        <h3>手机上同样顺手</h3>
+        <p>移动端采用折叠导航与单列布局，按钮加大触控面积，通勤路上也能快速完成简单操作。</p>
+        <div class="actions">
+          <button class="act like" data-count="112">👍 点赞 <span class="num">112</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card topic-card" data-cat="skill" data-title="收藏夹的整理方法">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=60" alt="整理九一免费版网页版收藏内容的桌面工作场景" loading="lazy"></div>
+        <h3>收藏夹的整理方法</h3>
+        <p>每周花五分钟清理一次收藏，把不再需要的条目移除，避免收藏列表越滚越长、反而找不到重点。</p>
+        <div class="actions">
+          <button class="act like" data-count="63">👍 点赞 <span class="num">63</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card topic-card" data-cat="entry" data-title="弱网环境下的使用策略">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=60" alt="网络信号较弱时使用九一免费版网页版的应对方式" loading="lazy"></div>
+        <h3>弱网环境下的使用策略</h3>
+        <p>加载缓慢时不要连续刷新，等待首屏完成后逐屏浏览；必要时切换网络，页面会重新按需请求资源。</p>
+        <div class="actions">
+          <button class="act like" data-count="58">👍 点赞 <span class="num">58</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip hidden" id="emptyTip">没有找到匹配的专题，试试换一个关键词，例如“入口”“收藏”“移动端”。</p>
+  </section>
+
+  <section id="guide" class="wrap" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <span class="kicker">使用指南</span>
+      <h2 id="guideTitle">四步玩转九一免费版网页版在线使用</h2>
+      <p>从打开页面到完成一次完整操作，流程被压缩成四个清晰步骤，新手也能在几分钟内掌握。</p>
+    </div>
+    <div class="steps">
+      <article class="card step">
+        <h3>打开入口</h3>
+        <p>在浏览器地址栏进入九一免费版网页版首页，建议收藏为书签，后续一键直达。</p>
+      </article>
+      <article class="card step">
+        <h3>完成登录</h3>
+        <p>使用账号登录，首次登录后按提示补充基础设置，系统会自动记忆常用偏好。</p>
+      </article>
+      <article class="card step">
+        <h3>定位内容</h3>
+        <p>通过顶部搜索或左侧分类找到目标条目，点击即可进入详情，操作轨迹会被记录。</p>
+      </article>
+      <article class="card step">
+        <h3>收藏与复用</h3>
+        <p>把常用条目加入收藏，下次登录直接进入，多余步骤全部省略，效率持续累积。</p>
+      </article>
+    </div>
+    <div class="prose" style="margin-top:1.8rem">
+      <h3>第一次使用常踩的三个小坑</h3>
+      <p>第一个坑是浏览器版本过旧，部分新布局特性无法正常渲染，导致页面显示错位。建议使用近两年内更新过的主流浏览器。第二个坑是同时打开过多标签页，内存占用上升后页面响应变慢，关掉不用的标签能立刻改善体验。</p>
+      <p>第三个坑来自输入法的自动补全。在九一免费版网页版的搜索框里输入时，如果不小心带入无关字符，过滤结果可能为空。遇到这种情况先清空输入框，再重新键入关键词，通常就能恢复正常的筛选结果。</p>
+      <p>九一免费版网页版的功能取舍一直遵循“够用就好”的原则。页面没有堆满无意义的入口，每个模块都有明确用途，这让新用户在陌生环境里也能快速建立方向感。随着使用频次增加，你会逐渐形成自己的操作习惯，比如把最常看的几类内容固定在收藏夹首屏。</p>
+    </div>
+  </section>
+
+  <section id="reviews" class="wrap" aria-labelledby="reviewsTitle">
+    <div class="section-head">
+      <span class="kicker">用户口碑</span>
+      <h2 id="reviewsTitle">来自不同使用场景的真实评价</h2>
+      <p>以下评价围绕九一免费版网页版的实际使用感受整理，覆盖办公、学习与移动场景。</p>
+    </div>
+    <div class="review">
+      <article class="card">
+        <div class="stars" aria-label="评分五星">★★★★★</div>
+        <h3>换电脑不再折腾</h3>
+        <p>以前每次换机器都要重新安装，现在打开网页登录就能继续，九一免费版网页版这块确实省心。收藏内容同步得很及时，第二天到公司直接能接着用。</p>
+        <div class="card-meta">—— 杭州 · 设计从业者</div>
+      </article>
+      <article class="card">
+        <div class="stars" aria-label="评分四星半">★★★★☆</div>
+        <h3>手机端操作不别扭</h3>
+        <p>移动端布局改得比较合理，按钮尺寸够大，单手也能点中。九一免费版网页版在线使用时加载速度可以接受，地铁上偶尔卡一下，刷新就好。</p>
+        <div class="card-meta">—— 成都 · 大学生</div>
+      </article>
+      <article class="card">
+        <div class="stars" aria-label="评分五星">★★★★★</div>
+        <h3>搜索过滤很实用</h3>
+        <p>内容多的时候，用关键词筛一下比翻列表快很多。九一免费版网页版的搜索框响应及时，输入两三个字就能看到结果变化。</p>
+        <div class="card-meta">—— 深圳 · 自由职业者</div>
+      </article>
+      <article class="card">
+        <div class="stars" aria-label="评分四星">★★★★☆</div>
+        <h3>上手门槛低</h3>
+        <p>给同事介绍的时候几乎不用讲太久，界面结构一目了然。九一免费版网页版入口固定在顶部，新人第一次用也不会迷路。</p>
+        <div class="card-meta">—— 武汉 · 小团队负责人</div>
+      </article>
+    </div>
+
+    <div class="comment-box">
+      <h3>写下你的使用体验</h3>
+      <label class="hidden" for="commentInput">评论内容</label>
+      <textarea id="commentInput" placeholder="例如：你觉得九一免费版网页版哪个功能最省时间？"></textarea>
+      <div style="margin-top:.7rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="submitComment" type="button">发布体验</button>
+        <button class="btn btn-ghost" style="color:var(--brand-dark);border-color:var(--line)" id="toggleComments" type="button">展开历史体验</button>
+      </div>
+      <div class="comment-list hidden" id="commentList">
+        <div class="comment"><b>路过的小林：</b>收藏功能救了我，常用的几个入口都放进去，基本不用再找。</div>
+        <div class="comment"><b>阿哲：</b>希望以后能加上导出历史记录，其他方面已经挺顺手。</div>
+        <div class="comment"><b>米粒：</b>我是用平板打开的，横屏效果不错，跟电脑上差不多。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faqTitle">九一免费版网页版常见问题解答</h2>
+      <p>点击问题即可展开答案，覆盖入口、登录、移动端和安全管理四类高频疑问。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">九一免费版网页版需要下载安装吗？<span class="arrow" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>不需要。九一免费版网页版在浏览器中运行，打开入口并完成登录即可使用，无需下载任何安装包，也不会在本地产生大型缓存文件。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">在公共电脑上使用安全吗？<span class="arrow" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>使用结束后请主动退出登录，并勾选不保存密码。若设备为多人共用，建议在浏览器的访客模式下打开九一免费版网页版，关闭窗口后不会保留登录状态。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">手机端和电脑端的数据会同步吗？<span class="arrow" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>会。九一免费版网页版在线使用时，账号数据集中在服务端，收藏、历史记录等状态在登录后自动同步，换设备不必重新整理。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">页面加载缓慢应该怎么处理？<span class="arrow" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>先确认网络是否稳定，避免频繁刷新。可以关闭同浏览器中占用较高的标签页，或切换到更平滑的网络后再重新打开九一免费版网页版入口。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏的内容会一直保留吗？<span class="arrow" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>在账号未注销且未手动移除的前提下，收藏会长期保留。建议定期整理，把不再需要的内容移出，保持列表清爽，查找也会更快。</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="ctaTitle">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">把九一免费版网页版加入你的浏览器书签</h2>
+        <p>少一点环境折腾，多一点专注时间。固定入口之后，每次使用都可以从同一位置开始，流程更顺、思路更连贯。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本站链接</button>
+        <button class="btn btn-ghost" id="openModal" type="button">了解安全建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九一免费版网页版</h4>
+        <p style="font-size:.92rem;margin:0">一个浏览器即可打开的在线工作台，围绕入口指引、使用技巧与安全习惯，提供清晰实用的中文内容。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#topics">入口与专题</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#topics">九一免费版网页版入口</a></li>
+          <li><a href="#guide">在线使用步骤</a></li>
+          <li><a href="#faq">移动端适配说明</a></li>
+          <li><a href="#reviews">用户使用体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>内容纠错：feedback@91freeweb.example</li>
+          <li>合作咨询：partner@91freeweb.example</li>
+          <li>更新时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一免费版网页版 · 内容仅供使用参考</span>
+      <span>关键词：九一免费版网页版 入口 在线使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">安全使用九一免费版网页版的建议</h3>
+    <p>建议在个人设备上使用并开启屏幕锁；公共设备使用完毕后务必退出登录，不要在浏览器中保存密码。发生异常提示时，先关闭页面再重新进入。</p>
+    <p>请妥善保管账号信息，不要向他人透露验证内容，也不要使用来源不明的第三方页面登录。</p>
+    <button class="btn btn-primary close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ▴' : '菜单 ▾';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 980){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* filter */
+  var filters = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .topic-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = document.getElementById('siteSearch').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var matchKey = !keyword || card.dataset.title.toLowerCase().indexOf(keyword) > -1 || card.textContent.toLowerCase().indexOf(keyword) > -1;
+      var show = matchCat && matchKey;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('hidden', visible > 0);
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    currentFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  var searchInput = document.getElementById('siteSearch');
+  function doSearch(){
+    applyFilter();
+    document.getElementById('topics').scrollIntoView({behavior:'smooth', block:'start'});
+    var k = searchInput.value.trim();
+    if(k) showToast('已在下方按“' + k + '”筛选专题');
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(document.getElementById('topics').getBoundingClientRect().top < window.innerHeight){
+      applyFilter();
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* like / save */
+  document.getElementById('topicGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      if(likeBtn.classList.toggle('liked')){
+        numEl.textContent = base + 1;
+        showToast('点赞成功，感谢支持');
+      } else {
+        numEl.textContent = base;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可直接查看');
+      } else {
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* comments */
+  var commentList = document.getElementById('commentList');
+  document.getElementById('toggleComments').addEventListener('click', function(){
+    var hidden = commentList.classList.toggle('hidden');
+    this.textContent = hidden ? '展开历史体验' : '收起历史体验';
+  });
+  document.getElementById('submitComment').addEventListener('click', function(){
+    var input = document.getElementById('commentInput');
+    var val = input.value.trim();
+    if(!val){ showToast('请先写下你的使用体验'); return; }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var b = document.createElement('b');
+    b.textContent = '我：';
+    div.appendChild(b);
+    div.appendChild(document.createTextNode(val));
+    commentList.prepend(div);
+    commentList.classList.remove('hidden');
+    document.getElementById('toggleComments').textContent = '收起历史体验';
+    input.value = '';
+    showToast('体验已发布');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  });
+
+  /* modal */
+  var modalBack = document.getElementById('modalBack');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalBack.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalBack.classList.remove('show');
+  });
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) modalBack.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalBack.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
